@@ -21,7 +21,7 @@ public class BookService {
 
         if(book != null){
             System.out.println("=== Book Details ===");
-            System.out.println("Sr No : " + book.getSrNo() + "Book Name: " + book.getBookName() + "author Name: " +book.getAuthorName());
+            System.out.println("Sr No : " + book.getSrNo() +" ," + " Book Name: " + book.getBookName() +" ," + " author Name: " +book.getAuthorName());
 
         }else {
             System.out.println("No Book for serial No " + srNo + "Found");
