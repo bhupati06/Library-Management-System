@@ -51,10 +51,10 @@ public class BookService {
         int srNo = sc.nextInt();
 
         System.out.println("Enter Book Name");
-        String bookName = sc.nextLine();
+        String bookName = sc.next();
 
         System.out.println("Enter Author Name");
-        String authorName = sc.nextLine();
+        String authorName = sc.next();
 
 
         System.out.println("Enter Quantity of books:");
@@ -115,7 +115,7 @@ public class BookService {
         StudentDao dao = new StudentDao();
 
         System.out.println("Enter Reg Number:");
-        String regNum = sc.nextLine();
+        String regNum = sc.next();
 
         boolean isExist = dao.getStudentByRegno(conn, regNum);
 
@@ -149,7 +149,7 @@ public class BookService {
         StudentDao dao = new StudentDao();
 
         System.out.println("Enter Reg Number:");
-        String regNum = sc.nextLine();
+        String regNum = sc.next();
 
         boolean isExist = dao.getStudentByRegno(conn, regNum);
 
